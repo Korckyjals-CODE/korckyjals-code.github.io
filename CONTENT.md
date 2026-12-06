@@ -52,7 +52,7 @@ Plain strings are allowed where language does not matter (brand name, email, sta
 
 **experience.items**
 
-- `role` (i18n), `org`, `period`, `stack` (string[]), `outcomes` (i18n[])
+- `role` (i18n), `org` (optional; omitted on purpose so no workplace is shown), `period`, `stack` (string[]), `outcomes` (i18n[])
 
 **projects.items**
 

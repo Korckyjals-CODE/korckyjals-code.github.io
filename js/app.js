@@ -232,7 +232,7 @@
         (item) => `<article class="experience-card">
           <h3>${escapeHtml(t(item.role))}</h3>
           <div class="experience-card__meta">
-            <span>${escapeHtml(item.org)}</span>
+            ${item.org ? `<span>${escapeHtml(item.org)}</span>` : ""}
             <span>${escapeHtml(item.period)}</span>
           </div>
           ${renderTags(item.stack)}
