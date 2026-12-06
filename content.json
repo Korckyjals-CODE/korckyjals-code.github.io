@@ -273,8 +273,8 @@
           "es": "Consultoría, VBA e IoT"
         },
         "description": {
-          "en": "Korckyjals-CODE founded. Office VBA automation and AnselmoBot (email-driven Office tasks). Visio automation for Ericsson Brazil site drawings. C firmware maintenance for IoT devices under Agile (Git, Jira, Bitbucket).",
-          "es": "Se funda Korckyjals-CODE. Automatización con Office VBA y AnselmoBot (tareas de Office por correo). Automatización Visio para dibujos de sitios de Ericsson Brasil. Mantenimiento de firmware en C para IoT con Agile (Git, Jira, Bitbucket)."
+          "en": "Korckyjals-CODE founded. Office VBA automation and AnselmoBot (email-driven Office tasks). Visio automation for a multinational telecom company's site drawings in Brazil. C firmware maintenance for IoT devices under Agile (Git, Jira, Bitbucket).",
+          "es": "Se funda Korckyjals-CODE. Automatización con Office VBA y AnselmoBot (tareas de Office por correo). Automatización Visio para dibujos de sitios de una multinacional de telecomunicaciones en Brasil. Mantenimiento de firmware en C para IoT con Agile (Git, Jira, Bitbucket)."
         },
         "topics": [
           "VBA",
@@ -588,7 +588,7 @@
         ]
       },
       {
-        "title": "Ericsson Brazil site-drawing automation",
+        "title": "Telecom site-drawing automation (Brazil)",
         "blurb": {
           "en": "Visio analysis of telecom site-installation drawings to auto-generate inventories, forms, technical sheets, and reports. About 5 hours to 5 minutes per site.",
           "es": "Análisis Visio de dibujos de instalación para inventarios, formularios, fichas técnicas y reportes. De unas 5 horas a 5 minutos por sitio."
